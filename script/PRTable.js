@@ -1,5 +1,5 @@
 const createPRTable = async () => {
-    const data = await loadJsonData('../PR.json');
+    const data = await loadJsonData('PR.json');
 
     const rows = [];
     let i = 0;
