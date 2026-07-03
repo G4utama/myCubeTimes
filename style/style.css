@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    --background: rgba(0, 0, 0, 0.9);
+    --darkGray: rgba(255, 255, 255, 0.25);
+    --lightGray: rgba(255, 255, 255, 0.75);
+}
+
+html{
+    height: 100%;
+    background: var(--background);
+    color: var(--lightGray);
+    font-family: "Courier New", monospace;
+    font-size: 0.9em;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    margin: 2em;
+}
+
+h1{
+    margin: 1em 0;
+}
+
+a{
+    color: var(--lightGray);
+    text-decoration: none;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+hr{
+    width: 100%;
+    border: 1px solid #ddd;
+    margin: 2em 0;
+}
+
+br{
+    margin-bottom: 0.5em;
+}
+
+table{
+    border-collapse: collapse;
+    max-width: 1920px;
+    border: 1px solid #ddd;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+th, td{
+    text-align: center;
+    padding: 1em;
+    border: 1px solid #ddd;
+}
+
+table, canvas{
+    margin: 2em;
+}
+
+canvas{
+    max-width: 1920px;
+    max-height: 1080px;
+}
+
+/* Cards */
+
+.card{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    max-width: 1080px;
+}
+
+.card a{
+    border: 2px solid var(--lightGray);
+    border-radius: 5px;
+    padding: 1.5em;
+    margin: 1em;
+    text-decoration: none;
+    color: var(--lightGray);
+    text-align: center;
+    flex-direction: column;
+}
+
+.card a:hover{
+    background-color: var(--darkGray);
+}
+
+.card a:active{
+    background-color: var(--lightGray);
+}
+
+.card h2{
+    margin-bottom: 0.5em;
+}
+
+.grayscale{
+    filter: grayscale(1);
+}

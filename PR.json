@@ -1,0 +1,128 @@
+[
+    {
+        "cube": "3x3",
+        "method": "CFOP",
+        "sinPB": 8.67,
+        "sinPR": 10.50,
+        "avgPR": 12.21
+    },
+    {
+        "cube": "3x3",
+        "method": "ZZ",
+        "sinPB": 9.64,
+        "sinPR": null,
+        "avgPR": null
+    },
+    {
+        "cube": "3x3",
+        "method": "ROUX",
+        "sinPB": 14.68,
+        "sinPR": null,
+        "avgPR": null
+    },
+    {
+        "cube": "2x2",
+        "method": "Ortega",
+        "sinPB": 1.34,
+        "sinPR": 2.94,
+        "avgPR": 4.53
+    },
+    {
+        "cube": "4x4",
+        "method": "Yau",
+        "sinPB": 33.85,
+        "sinPR": 42.78,
+        "avgPR": 48.32
+    },
+    {
+        "cube": "4x4",
+        "method": "Hoya",
+        "sinPB": 42.97,
+        "sinPR": null,
+        "avgPR": null
+    },
+    {
+        "cube": "5x5",
+        "method": "Yau",
+        "sinPB": 90.24,
+        "sinPR": 90.24,
+        "avgPR": 103.14
+    },
+    {
+        "cube": "6x6",
+        "method": "Yau",
+        "sinPB": 197.53,
+        "sinPR": 197.53,
+        "avgPR": 213.55
+    },
+    {
+        "cube": "7x7",
+        "method": "Yau",
+        "sinPB": 289.06,
+        "sinPR": 289.06,
+        "avgPR": 319.35
+    },
+    {
+        "cube": "FMC",
+        "method": "NISS",
+        "sinPB": 36,
+        "sinPR": 36,
+        "avgPR": 42.37
+    },
+    {
+        "cube": "OH",
+        "method": "CFOP",
+        "sinPB": 11.69,
+        "sinPR": 17.60,
+        "avgPR": 20.78
+    },
+    {
+        "cube": "OH",
+        "method": "ZZ",
+        "sinPB": 20.19,
+        "sinPR": null,
+        "avgPR": null
+    },
+    {
+        "cube": "Clock",
+        "method": "Beginner",
+        "sinPB": 12.04,
+        "sinPR": 14.19,
+        "avgPR": 16.90
+    },
+    {
+        "cube": "Megaminx",
+        "method": "Beginner",
+        "sinPB": 106.76,
+        "sinPR": 106.76,
+        "avgPR": 139.70
+    },
+    {
+        "cube": "Pyraminx",
+        "method": "Top First",
+        "sinPB": 3.73,
+        "sinPR": 3.73,
+        "avgPR": 7.08
+    },
+    {
+        "cube": "Skewb",
+        "method": "Sarah's Intermediate",
+        "sinPB": 3.00,
+        "sinPR": 4.72,
+        "avgPR": 6.91
+    },
+    {
+        "cube": "Square-1",
+        "method": "Lin",
+        "sinPB": 8.71,
+        "sinPR": 17.50,
+        "avgPR": 23.94
+    },
+    {
+        "cube": "FTO",
+        "method": "Bencisco",
+        "sinPB": 33.40,
+        "sinPR": null,
+        "avgPR": null
+    }
+]
