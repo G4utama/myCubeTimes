@@ -1,0 +1,170 @@
+[
+    {
+        "date": "2022",
+        "comp": "Carpi Goes Big",
+        "compShort": "Carpi",
+        "round": ["1", "2", "F"],
+        "sin": [51.96, 50.72, 53.20],
+        "avg": [56.31, 55.00, 56.16]
+    },
+    {
+        "date": "2022",
+        "comp": "Trentin Open",
+        "compShort": "Trentin",
+        "round": ["1"],
+        "sin": [50.22],
+        "avg": [55.13]
+    },
+    {
+        "date": "2022",
+        "comp": "Castenaso Strikes Back",
+        "compShort": "Castenaso",
+        "round": ["1", "F"],
+        "sin": [54.16, 48.90],
+        "avg": [59.19, 53.59]
+    },
+    {
+        "date": "2022",
+        "comp": "Crevalcore al Cubo",
+        "compShort": "Crevalcore",
+        "round": ["1"],
+        "sin": [43.05],
+        "avg": [57.63]
+    },
+    {
+        "date": "2023",
+        "comp": "Cavarzere Cube Days",
+        "compShort": "Cavarzere",
+        "round": ["1", "F"],
+        "sin": [45.84, 49.06],
+        "avg": [54.24, 55.22]
+    },
+    {
+        "date": "2023",
+        "comp": "Valsugana Speedcubing",
+        "compShort": "Valsugana",
+        "round": ["1"],
+        "sin": [52.30],
+        "avg": [57.82]
+    },
+    {
+        "date": "2023",
+        "comp": "Serenissima Warm Up",
+        "compShort": "Serenissima",
+        "round": ["F"],
+        "sin": [45.69],
+        "avg": [49.55]
+    },
+    {
+        "date": "2023",
+        "comp": "Feltre: WC Warmup",
+        "compShort": "Feltre",
+        "round": ["1"],
+        "sin": [50.50],
+        "avg": [55.44]
+    },
+    {
+        "date": "2023",
+        "comp": "Italian Championship",
+        "compShort": "IC 2023",
+        "round": ["1", "2"],
+        "sin": [55.40, 51.94],
+        "avg": [null, 54.36]
+    },
+    {
+        "date": "2024",
+        "comp": "Cavarzere al Cubo",
+        "compShort": "Cavarzere",
+        "round": ["1"],
+        "sin": [50.54],
+        "avg": [55.07]
+    },
+    {
+        "date": "2024",
+        "comp": "Crevalcore al Cubo",
+        "compShort": "Crevalcore",
+        "round": ["1", "F"],
+        "sin": [50.31, 49.52],
+        "avg": [56.70, 52.15]
+    },
+    {
+        "date": "2024",
+        "comp": "Italian Open",
+        "compShort": "Italian",
+        "round": ["1"],
+        "sin": [45.66],
+        "avg": [56.45]
+    },
+    {
+        "date": "2024",
+        "comp": "Rubik's Italian Championship",
+        "compShort": "IC 2024",
+        "round": ["1", "2"],
+        "sin": [54.01, 43.36],
+        "avg": [56.15, 59.25]
+    },
+    {
+        "date": "2025",
+        "comp": "Crevalcore al Cubo",
+        "compShort": "Crevalcore",
+        "round": ["1", "F"],
+        "sin": [49.10, 45.13],
+        "avg": [53.42, 53.02]
+    },
+    {
+        "date": "2025",
+        "comp": "Cavarzere al Cubo",
+        "compShort": "Cavarzere",
+        "round": ["1"],
+        "sin": [46.84],
+        "avg": [51.94]
+    },
+    {
+        "date": "2025",
+        "comp": "Illasi al Cubo",
+        "compShort": "Illasi",
+        "round": ["1", "2"],
+        "sin": [43.74, 48.01],
+        "avg": [50.90, 51.54]
+    },
+    {
+        "date": "2025",
+        "comp": "Campiglia Open",
+        "compShort": "Campiglia",
+        "round": ["1", "F"],
+        "sin": [44.13, 42.78],
+        "avg": [52.30, 49.57]
+    },
+    {
+        "date": "2025",
+        "comp": "Rubik's Italian Championship",
+        "compShort": "IC 2025",
+        "round": ["1", "2"],
+        "sin": [44.79, 46.03],
+        "avg": [48.32, 50.02]
+    },
+    {
+        "date": "2026",
+        "comp": "Illasi al Cubo",
+        "compShort": "Illasi",
+        "round": ["1", "2"],
+        "sin": [45.93, 45.21],
+        "avg": [53.28, 48.54]
+    },
+    {
+        "date": "2026",
+        "comp": "Minerbe Open",
+        "compShort": "Minerbe",
+        "round": ["1", "F"],
+        "sin": [47.40, 44.00],
+        "avg": [50.85, 52.54]
+    },
+    {
+        "date": "2026",
+        "comp": "Cavarzere al Cubo",
+        "compShort": "Cavarzere",
+        "round": ["1", "F"],
+        "sin": [49.08, 44.19],
+        "avg": [51.45, 49.49]
+    }
+]
