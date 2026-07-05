@@ -1,0 +1,138 @@
+[
+    {
+        "date": "2022",
+        "comp": "Carpi Goes Big",
+        "compShort": "Carpi",
+        "round": ["1", "2"],
+        "sin": [119.98, 119.67],
+        "avg": [null, 131.62]
+    },
+    {
+        "date": "2022",
+        "comp": "Castenaso Strikes Back",
+        "compShort": "Castenaso",
+        "round": ["1", "2"],
+        "sin": [97.20, 101.31],
+        "avg": [108.61, 107.96]
+    },
+    {
+        "date": "2022",
+        "comp": "Crevalcore al Cubo",
+        "compShort": "Crevalcore",
+        "round": ["1", "2"],
+        "sin": [95.24, 95.58],
+        "avg": [110.94, 103.14]
+    },
+    {
+        "date": "2023",
+        "comp": "Cavarzere Cube Days",
+        "compShort": "Cavarzere",
+        "round": ["1", "2"],
+        "sin": [90.24, 97.84],
+        "avg": [108.07, 105.65]
+    },
+    {
+        "date": "2023",
+        "comp": "Valsugana Speedcubing",
+        "compShort": "Valsugana",
+        "round": ["1"],
+        "sin": [105.09],
+        "avg": [null]
+    },
+    {
+        "date": "2023",
+        "comp": "Serenissima Warm Up",
+        "compShort": "Serenissima",
+        "round": ["F"],
+        "sin": [109.51],
+        "avg": [115.64]
+    },
+    {
+        "date": "2023",
+        "comp": "Italian Championship",
+        "compShort": "IC 2023",
+        "round": ["1"],
+        "sin": [108.06],
+        "avg": [null]
+    },
+    {
+        "date": "2024",
+        "comp": "Cavarzere al Cubo",
+        "compShort": "Cavarzere",
+        "round": ["1", "F"],
+        "sin": [112.84, 111.11],
+        "avg": [116.66, 116.40]
+    },
+    {
+        "date": "2024",
+        "comp": "Crevalcore al Cubo",
+        "compShort": "Crevalcore",
+        "round": ["1", "F"],
+        "sin": [103.17, 102.20],
+        "avg": [106.83, 113.58]
+    },
+    {
+        "date": "2024",
+        "comp": "Rubik's Italian Championship",
+        "compShort": "IC 2024",
+        "round": ["1"],
+        "sin": [121.65],
+        "avg": [null]
+    },
+    {
+        "date": "2024",
+        "comp": "Verona Big & Blind",
+        "compShort": "Verona",
+        "round": ["1"],
+        "sin": [110.08],
+        "avg": [null]
+    },
+    {
+        "date": "2025",
+        "comp": "Crevalcore al Cubo",
+        "compShort": "Crevalcore",
+        "round": ["1"],
+        "sin": [124.45],
+        "avg": [null]
+    },
+    {
+        "date": "2025",
+        "comp": "Cavarzere al Cubo",
+        "compShort": "Cavarzere",
+        "round": ["F"],
+        "sin": [105.57],
+        "avg": [null]
+    },
+    {
+        "date": "2025",
+        "comp": "Campiglia Open",
+        "compShort": "Campiglia",
+        "round": ["1", "F"],
+        "sin": [103.78, 109.20],
+        "avg": [null, 117.67]
+    },
+    {
+        "date": "2025",
+        "comp": "Rubik's Italian Championship",
+        "compShort": "IC 2025",
+        "round": ["1"],
+        "sin": [101.79],
+        "avg": [null]
+    },
+    {
+        "date": "2026",
+        "comp": "Minerbe Open",
+        "compShort": "Minerbe",
+        "round": ["1"],
+        "sin": [122.93],
+        "avg": [null]
+    },
+    {
+        "date": "2026",
+        "comp": "Cavarzere al Cubo",
+        "compShort": "Cavarzere",
+        "round": ["1", "F"],
+        "sin": [110.70, 98.73],
+        "avg": [null, 110.14]
+    }
+]
