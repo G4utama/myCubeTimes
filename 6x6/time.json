@@ -1,0 +1,106 @@
+[
+    {
+        "date": "2022",
+        "comp": "Carpi Goes Big",
+        "compShort": "Carpi",
+        "round": ["1", "F"],
+        "sin": [278.60, 219.43],
+        "avg": [null, 249.88]
+    },
+    {
+        "date": "2022",
+        "comp": "Crevalcore al Cubo",
+        "compShort": "Crevalcore",
+        "round": ["1"],
+        "sin": [197.53],
+        "avg": [213.55]
+    },
+    {
+        "date": "2023",
+        "comp": "Valsugana Speedcubing",
+        "compShort": "Valsugana",
+        "round": ["1"],
+        "sin": [219.36],
+        "avg": [null]
+    },
+    {
+        "date": "2023",
+        "comp": "Italian Championship",
+        "compShort": "IC 2023",
+        "round": ["1"],
+        "sin": [246.02],
+        "avg": [null]
+    },
+    {
+        "date": "2024",
+        "comp": "Crevalcore al Cubo",
+        "compShort": "Crevalcore",
+        "round": ["1", "F"],
+        "sin": [204.71, 217.00],
+        "avg": [215.57, 227.07]
+    },
+    {
+        "date": "2024",
+        "comp": "Italian Open",
+        "compShort": "Italian",
+        "round": ["F"],
+        "sin": [228.26],
+        "avg": [null]
+    },
+    {
+        "date": "2024",
+        "comp": "Rubik's Italian Championship",
+        "compShort": "IC 2024",
+        "round": ["1"],
+        "sin": [245.02],
+        "avg": [null]
+    },
+    {
+        "date": "2024",
+        "comp": "Verona Big & Blind",
+        "compShort": "Verona",
+        "round": ["1"],
+        "sin": [228.21],
+        "avg": [null]
+    },
+    {
+        "date": "2025",
+        "comp": "Crevalcore al Cubo",
+        "compShort": "Crevalcore",
+        "round": ["F"],
+        "sin": [214.69],
+        "avg": [227.51]
+    },
+    {
+        "date": "2025",
+        "comp": "Cavarzere al Cubo",
+        "compShort": "Cavarzere",
+        "round": ["F"],
+        "sin": [238.49],
+        "avg": [null]
+    },
+    {
+        "date": "2025",
+        "comp": "Campiglia Open",
+        "compShort": "Campiglia",
+        "round": ["F"],
+        "sin": [247.72],
+        "avg": [null]
+    },
+    {
+        "date": "2026",
+        "comp": "Minerbe Open",
+        "compShort": "Minerbe",
+        "round": ["1", "2"],
+        "sin": [227.04, 231.50],
+        "avg": [null, 234.69]
+    },
+    {
+        "date": "2026",
+        "comp": "Cavarzere al Cubo",
+        "compShort": "Cavarzere",
+        "round": ["F"],
+        "sin": [232.04],
+        "avg": [null]
+    }
+]
