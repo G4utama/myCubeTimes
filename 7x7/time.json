@@ -1,0 +1,82 @@
+[
+    {
+        "date": "2022",
+        "comp": "Carpi Goes Big",
+        "compShort": "Carpi",
+        "round": ["1", "F"],
+        "sin": [419.35, 359.04],
+        "avg": [null, 387.05]
+    },
+    {
+        "date": "2022",
+        "comp": "Crevalcore al Cubo",
+        "compShort": "Crevalcore",
+        "round": ["1", "2"],
+        "sin": [289.06, 301.52],
+        "avg": [319.35, 322.57]
+    },
+    {
+        "date": "2023",
+        "comp": "Serenissima Warm Up",
+        "compShort": "Serenissima",
+        "round": ["F"],
+        "sin": [330.78],
+        "avg": [null]
+    },
+    {
+        "date": "2023",
+        "comp": "Italian Championship",
+        "compShort": "IC 2023",
+        "round": ["1"],
+        "sin": [352.95],
+        "avg": [null]
+    },
+    {
+        "date": "2024",
+        "comp": "Crevalcore al Cubo",
+        "compShort": "Crevalcore",
+        "round": ["F"],
+        "sin": [354.15],
+        "avg": [null]
+    },
+    {
+        "date": "2024",
+        "comp": "Italian Open",
+        "compShort": "Italian",
+        "round": ["F"],
+        "sin": [368.67],
+        "avg": [null]
+    },
+    {
+        "date": "2024",
+        "comp": "Rubik's Italian Championship",
+        "compShort": "IC 2024",
+        "round": ["1"],
+        "sin": [354.77],
+        "avg": [null]
+    },
+    {
+        "date": "2024",
+        "comp": "Verona Big & Blind",
+        "compShort": "Verona",
+        "round": ["1"],
+        "sin": [402.26],
+        "avg": [null]
+    },
+    {
+        "date": "2025",
+        "comp": "Campiglia Open",
+        "compShort": "Campiglia",
+        "round": ["F"],
+        "sin": [400.31],
+        "avg": [null]
+    },
+    {
+        "date": "2026",
+        "comp": "Minerbe Open",
+        "compShort": "Minerbe",
+        "round": ["1"],
+        "sin": [397.89],
+        "avg": [null]
+    }
+]
