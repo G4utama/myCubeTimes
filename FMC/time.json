@@ -1,0 +1,34 @@
+[
+    {
+        "date": "2023",
+        "comp": "FMC Italy",
+        "compShort": "IC 2023",
+        "round": ["F"],
+        "sin": [41.00],
+        "avg": [45.00]
+    },
+    {
+        "date": "2024",
+        "comp": "Crevalcore al Cubo",
+        "compShort": "Crevalcore",
+        "round": ["F"],
+        "sin": [43],
+        "avg": [null]
+    },
+    {
+        "date": "2024",
+        "comp": "FMC Europe",
+        "compShort": "EU",
+        "round": ["F"],
+        "sin": [36],
+        "avg": [43.00]
+    },
+    {
+        "date": "2025",
+        "comp": "FMC Fun in Verona",
+        "compShort": "Verona",
+        "round": ["1", "F"],
+        "sin": [41, 42],
+        "avg": [42.67, 45.00]
+    }
+]
