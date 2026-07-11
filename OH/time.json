@@ -1,0 +1,106 @@
+[
+    {
+        "date": "2022",
+        "comp": "AssoKappa Meets Speedcubing",
+        "compShort": "AssoKappa",
+        "round": ["F"],
+        "sin": [23.54],
+        "avg": [28.22]
+    },
+    {
+        "date": "2022",
+        "comp": "Trentin Open",
+        "compShort": "Trentin",
+        "round": ["1"],
+        "sin": [23.34],
+        "avg": [28.68]
+    },
+    {
+        "date": "2023",
+        "comp": "Cavarzere Cube Days",
+        "compShort": "Cavarzere",
+        "round": ["1", "F"],
+        "sin": [23.93, 25.45],
+        "avg": [28.12, 27.10]
+    },
+    {
+        "date": "2023",
+        "comp": "Feltre: WC Warmup",
+        "compShort": "Feltre",
+        "round": ["1"],
+        "sin": [26.75],
+        "avg": [34.62]
+    },
+    {
+        "date": "2023",
+        "comp": "Italian Championship",
+        "compShort": "IC 2023",
+        "round": ["1"],
+        "sin": [26.91],
+        "avg": [30.22]
+    },
+    {
+        "date": "2024",
+        "comp": "Cavarzere al Cubo",
+        "compShort": "Cavarzere",
+        "round": ["1", "F"],
+        "sin": [23.90, 19.27],
+        "avg": [28.61, 26.00]
+    },
+    {
+        "date": "2024",
+        "comp": "Italian Open",
+        "compShort": "Italian",
+        "round": ["1"],
+        "sin": [20.43],
+        "avg": [23.18]
+    },
+    {
+        "date": "2024",
+        "comp": "Rubik's Italian Championship",
+        "compShort": "IC 2024",
+        "round": ["1"],
+        "sin": [31.06],
+        "avg": [null]
+    },
+    {
+        "date": "2025",
+        "comp": "Cavarzere al Cubo",
+        "compShort": "Cavarzere",
+        "round": ["F"],
+        "sin": [19.49],
+        "avg": [26.21]
+    },
+    {
+        "date": "2025",
+        "comp": "Illasi al Cubo",
+        "compShort": "Illasi",
+        "round": ["1"],
+        "sin": [20.32],
+        "avg": [24.44]
+    },
+    {
+        "date": "2025",
+        "comp": "Campiglia Open",
+        "compShort": "Campiglia",
+        "round": ["1", "F"],
+        "sin": [17.60, 19.93],
+        "avg": [20.78, 24.22]
+    },
+    {
+        "date": "2025",
+        "comp": "Rubik's Italian Championship",
+        "compShort": "IC 2025",
+        "round": ["1"],
+        "sin": [20.75],
+        "avg": [24.26]
+    },
+    {
+        "date": "2026",
+        "comp": "Illasi al Cubo",
+        "compShort": "Illasi",
+        "round": ["1", "F"],
+        "sin": [19.41, 18.49],
+        "avg": [22.75, 21.80]
+    }
+]
