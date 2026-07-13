@@ -1,0 +1,74 @@
+[
+    {
+        "date": "2022",
+        "comp": "Carpi Goes Big",
+        "compShort": "Carpi",
+        "round": ["1"],
+        "sin": [129.16],
+        "avg": [null]
+    },
+    {
+        "date": "2023",
+        "comp": "Valsugana Speedcubing",
+        "compShort": "Valsugana",
+        "round": ["F"],
+        "sin": [125.92],
+        "avg": [null]
+    },
+    {
+        "date": "2023",
+        "comp": "Feltre: WC Warmup",
+        "compShort": "Feltre",
+        "round": ["1", "F"],
+        "sin": [106.80, 106.76],
+        "avg": [null, 139.70]
+    },
+    {
+        "date": "2023",
+        "comp": "Italian Championship",
+        "compShort": "IC",
+        "round": ["1"],
+        "sin": [124.51],
+        "avg": [null]
+    },
+    {
+        "date": "2024",
+        "comp": "Italian Open",
+        "compShort": "Italian",
+        "round": ["1"],
+        "sin": [121.30],
+        "avg": [null]
+    },
+    {
+        "date": "2024",
+        "comp": "Rubik's Italian Championship",
+        "compShort": "IC",
+        "round": ["1"],
+        "sin": [136.17],
+        "avg": [null]
+    },
+    {
+        "date": "2024",
+        "comp": "Verona Big & Blind",
+        "compShort": "Verona",
+        "round": ["F"],
+        "sin": [115.80],
+        "avg": [null]
+    },
+    {
+        "date": "2025",
+        "comp": "Illasi al Cubo",
+        "compShort": "Illasi",
+        "round": ["1"],
+        "sin": [116.24],
+        "avg": [null]
+    },
+    {
+        "date": "2026",
+        "comp": "Cavarzere al Cubo",
+        "compShort": "Cavarzere",
+        "round": ["F"],
+        "sin": [119.44],
+        "avg": [null]
+    }
+]
