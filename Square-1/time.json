@@ -1,0 +1,98 @@
+[
+    {
+        "date": "2022",
+        "comp": "Trentin Open",
+        "compShort": "Trentin",
+        "round": ["1", "F"],
+        "sin": [26.67, 22.65],
+        "avg": [29.20, 28.55]
+    },
+    {
+        "date": "2022",
+        "comp": "Castenaso Strikes Back",
+        "compShort": "Castenaso",
+        "round": ["1", "F"],
+        "sin": [30.55, 28.04],
+        "avg": [36.31, 30.49]
+    },
+    {
+        "date": "2023",
+        "comp": "Cavarzere Cube Days",
+        "compShort": "Cavarzere",
+        "round": ["1", "F"],
+        "sin": [22.04, 24.30],
+        "avg": [27.10, 31.45]
+    },
+    {
+        "date": "2023",
+        "comp": "Feltre: WC Warmup",
+        "compShort": "Feltre",
+        "round": ["1", "F"],
+        "sin": [22.30, 28.70],
+        "avg": [33.69, 45.69]
+    },
+    {
+        "date": "2023",
+        "comp": "Italian Championship",
+        "compShort": "IC 2023",
+        "round": ["1"],
+        "sin": [19.54],
+        "avg": [25.46]
+    },
+    {
+        "date": "2024",
+        "comp": "Cavarzere al Cubo",
+        "compShort": "Cavarzere",
+        "round": ["1"],
+        "sin": [26.83],
+        "avg": [32.01]
+    },
+    {
+        "date": "2024",
+        "comp": "Italian Open",
+        "compShort": "Italian",
+        "round": ["F"],
+        "sin": [22.07],
+        "avg": [29.29]
+    },
+    {
+        "date": "2024",
+        "comp": "Rubik's Italian Championship",
+        "compShort": "IC 2024",
+        "round": ["1"],
+        "sin": [22.14],
+        "avg": [32.51]
+    },
+    {
+        "date": "2025",
+        "comp": "Cavarzere al Cubo",
+        "compShort": "Cavarzere",
+        "round": ["1"],
+        "sin": [25.65],
+        "avg": [30.73]
+    },
+    {
+        "date": "2025",
+        "comp": "Rubik's Italian Championship",
+        "compShort": "IC 2025",
+        "round": ["1"],
+        "sin": [17.50],
+        "avg": [23.94]
+    },
+    {
+        "date": "2026",
+        "comp": "Minerbe Open",
+        "compShort": "Minerbe",
+        "round": ["1"],
+        "sin": [21.78],
+        "avg": [28.92]
+    },
+    {
+        "date": "2026",
+        "comp": "Cavarzere al Cubo",
+        "compShort": "Cavarzere",
+        "round": ["F"],
+        "sin": [24.07],
+        "avg": [27.77]
+    }
+]
