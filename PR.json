@@ -29,15 +29,15 @@
     },
     {
         "cube": "4x4",
-        "method": "Yau",
-        "sinPB": 33.85,
-        "sinPR": 42.78,
-        "avgPR": 48.32
+        "method": "Hoya",
+        "sinPB": 40.55,
+        "sinPR": 40.88,
+        "avgPR": 47.74
     },
     {
         "cube": "4x4",
-        "method": "Hoya",
-        "sinPB": 42.97,
+        "method": "Yau",
+        "sinPB": 33.85,
         "sinPR": null,
         "avgPR": null
     },
@@ -47,6 +47,13 @@
         "sinPB": 90.24,
         "sinPR": 90.24,
         "avgPR": 103.14
+    },
+    {
+        "cube": "5x5",
+        "method": "Hoya",
+        "sinPB": 104.54,
+        "sinPR": null,
+        "avgPR": null
     },
     {
         "cube": "6x6",
@@ -73,8 +80,8 @@
         "cube": "OH",
         "method": "CFOP",
         "sinPB": 11.69,
-        "sinPR": 17.60,
-        "avgPR": 20.78
+        "sinPR": 17.44,
+        "avgPR": 20.21
     },
     {
         "cube": "OH",
@@ -106,9 +113,9 @@
     },
     {
         "cube": "Skewb",
-        "method": "Sarah's Intermediate",
+        "method": "Sarah's",
         "sinPB": 3.00,
-        "sinPR": 4.72,
+        "sinPR": 4.68,
         "avgPR": 6.91
     },
     {

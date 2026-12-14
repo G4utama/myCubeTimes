@@ -22,32 +22,27 @@ const createPRTable = async () => {
 
     const tableHtml = `
         <table>
-            <thead>
+            <tr>
+                <th rowspan="2" colspan="2">Cube</th>
+                <th rowspan="2">Method</th>
+                <th colspan="2">Sin</th>
+                <th>Avg</th>
+            </tr>
+            <tr>
+                <th>PB</th>
+                <th colspan="2">PR</th>
+            </tr>
+            ${rows.map(item => `
                 <tr>
-                    <th rowspan="2" colspan="2">Cube</th>
-                    <th rowspan="2">Method</th>
-                    <th colspan="2">Sin</th>
-                    <th>Avg</th>
+                    ${item.rowspan > 0 ? `<td rowspan="${item.rowspan}">${item.cube}</td><td rowspan="${item.rowspan}"><img style="width: 32px" src="assets/${item.cube}.png"></td>` : ''}
+                    <td>${item.method}</td>
+                    <td>${item.sinPB != null ? secondsToTime(item.sinPB) : ''}</td>
+                    ${item.showPR ? `
+                        <td rowspan="${item.rowspan}">${item.sinPR != null ? secondsToTime(item.sinPR) : ''}</td>
+                        <td rowspan="${item.rowspan}">${item.avgPR != null ? secondsToTime(item.avgPR) : ''}</td>
+                    ` : ''}
                 </tr>
-                <tr>
-                    <th>PB</th>
-                    <th>PR</th>
-                    <th>PR</th>
-                </tr>
-            </thead>
-            <tbody>
-                ${rows.map(item => `
-                    <tr>
-                        ${item.rowspan > 0 ? `<td rowspan="${item.rowspan}">${item.cube}</td><td rowspan="${item.rowspan}"><img style="width: 32px" src="assets/${item.cube}.png"></td>` : ''}
-                        <td>${item.method}</td>
-                        <td>${item.sinPB != null ? secondsToTime(item.sinPB) : ''}</td>
-                        ${item.showPR ? `
-                            <td rowspan="${item.rowspan}">${item.sinPR != null ? secondsToTime(item.sinPR) : ''}</td>
-                            <td rowspan="${item.rowspan}">${item.avgPR != null ? secondsToTime(item.avgPR) : ''}</td>
-                        ` : ''}
-                    </tr>
-                `).join('')}
-            </tbody>
+            `).join('')}
         </table>
     `;
     document.getElementById('PRTable').innerHTML = tableHtml;

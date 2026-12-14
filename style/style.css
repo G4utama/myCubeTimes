@@ -40,7 +40,7 @@ a:hover{
 
 hr{
     width: 100%;
-    border: 1px solid #ddd;
+    border: 1px solid var(--lightGray);
     margin: 2em 0;
 }
 
@@ -51,8 +51,7 @@ br{
 table{
     border-collapse: collapse;
     max-width: 1920px;
-    border: 1px solid #ddd;
-    width: 100%;
+    border: 1px solid var(--lightGray);
     align-items: center;
     justify-content: center;
 }
@@ -60,7 +59,10 @@ table{
 th, td{
     text-align: center;
     padding: 1em;
-    border: 1px solid #ddd;
+    border: 1px solid var(--lightGray);
+
+    box-sizing: border-box;
+    padding: 0.7em;
 }
 
 table, canvas{

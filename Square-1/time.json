@@ -94,5 +94,13 @@
         "round": ["F"],
         "sin": [24.07],
         "avg": [27.77]
+    },
+    {
+        "date": 2026,
+        "comp": "Rubik's Italian Championship",
+        "compShort": "IC 2026",
+        "round": ["1"],
+        "sin": [22.79],
+        "avg": [24.27]
     }
 ]
